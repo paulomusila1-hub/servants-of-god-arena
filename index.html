@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servants of God Arena | Welcome Home</title>
+    <!-- Google Fonts for clean, modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Servants of God Arena: worship, the Word and daily Sacred Whispers devotionals.">
+    <meta property="og:title" content="Servants of God Arena">
+    <meta property="og:description" content="Daily devotionals, weekly activities and events.">
+    <meta property="og:image" content="https://YOUR-DOMAIN/images/logo.png">
+    <link rel="icon" href="images/logo.png">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Servants of God Arena Logo" class="logo-img">
+                <span class="logo-text">Servants of God Arena</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Activities</a>
+                <a href="#sacred-whispers">Sacred Whispers</a>
+                <a href="#events">Events</a>
+                <a href="#leadership">Directors</a>
+                <a href="#contact" class="btn-nav">Contact us</a>
+            </nav>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-subtitle">A Place of Worship, Word &amp; Transformation</p>
+            <h1>Welcome to Servants of God Arena</h1>
+            <p class="hero-description">
+                Raising a generation empowered by the Spirit and grounded in truth. Join us this week as we encounter God together.
+            </p>
+
+            <!-- Year's Theme Spotlight Box -->
+            <div class="year-theme-box">
+    <div class="year-theme-header">
+        <span class="year-theme-tag">Theme of 2027</span>
+        <span class="year-theme-ref">Exodus 12:11</span>
+    </div>
+    <h2 class="year-theme-title">In Readiness; Prepared for the Exodus</h2>
+    <blockquote class="year-theme-scripture">
+        &ldquo;And thus shall ye eat it; with your loins girded, your shoes on your feet, and your staff in your hand; and ye shall eat it in haste: it is the LORD&rsquo;S passover.&rdquo;
+    </blockquote>
+</div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span class="section-tag">Who We Are</span>
+                <h2>Our Mission & Vision</h2>
+                <p>
+                    At Servants of God Arena, we are committed to preaching the uncompromising Word of God, fostering fervent prayer, and equipping believers to walk in their divine purpose.
+                </p>
+                <p>
+                    Whether you are seeking a spiritual home, prayer support, or a community that grows together in faith, there is a place for you here.
+                </p>
+            </div>
+            <div class="about-card">
+                <h3>Core Pillars</h3>
+                <ul>
+                    <li><strong>Spirit-Led Worship:</strong> Creating an atmosphere for God's presence.</li>
+                    <li><strong>Sound Doctrine:</strong> Practical, life-transforming biblical teaching.</li>
+                    <li><strong>Fellowship & Care:</strong> Building strong, supportive families in Christ.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Services Section -->
+    <section id="services" class="section services bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Join Us</span>
+                <h2>Weekly Activities</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Sunday Session</h3>
+                    <p class="time"> Sunday 8:00 PM – 09:00 PM EAT</p>
+                    <p>A session of Worship, Praise, and Preaching of the Word.</p>
+                </div>
+                <div class="card">
+                    <h3>Bible Study</h3>
+                    <p class="time">Mon, Tue, Thur, Fri and Sat. | 8:00 PM – 9:30 PM EAT</p>
+                    <p>Deep dive into Scripture and interactive spiritual growth.</p>
+                </div>
+                <div class="card">
+                    <h3>Q & A Session</h3>
+                    <p class="time">Wednesday | 8:00 PM – 9:30 PM EAT</p>
+                    <p>General Question and Answer Session with God's Servants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Sacred Whispers Daily Devotional Section -->
+    <section id="sacred-whispers" class="section sacred-whispers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Daily Spiritual Growth</span>
+                <h2>Sacred Whispers</h2>
+                <p class="section-subtitle">
+                    Daily prophetic reflections and Spirit-breathed teachings to strengthen your walk with God.
+                </p>
+            </div>
+
+            <!-- Today's Active Devotional Card (Auto-populated by script.js) -->
+            <article class="devotional-card" id="todayWhisperCard">
+                <div class="devotional-meta">
+                    <span class="devotional-badge" id="todayWhisperBadge">Today's Whisper</span>
+                    <span class="devotional-date" id="whisperDate"></span>
+                </div>
+
+                <h3 class="devotional-title" id="todayWhisperTitle"></h3>
+
+                <div class="devotional-body" id="todayWhisperBody"></div>
+
+                <div class="devotional-footer">
+                    <span class="devotional-author" id="todayWhisperAuthor"></span>
+                    <button type="button" class="btn-share" id="copyWhisperBtn">Copy Devotional to Share</button>
+                </div>
+            </article>
+
+            <!-- Past Whispers Collapsible Archive (Auto-populated by script.js) -->
+            <div class="whispers-archive" id="whispersArchiveWrapper">
+                <div class="archive-header">
+                    <h3>Previous Sacred Whispers</h3>
+                    <span class="archive-hint">Click any title below to read</span>
+                </div>
+                <div class="whisper-search-bar">
+    <input
+        type="text"
+        id="whisperSearchInput"
+        placeholder="Search any series, title, number, or keyword..."
+        aria-label="Search Sacred Whispers"
+    >
+    <button type="button" id="whisperSearchBtn">Search</button>
+    <button type="button" id="whisperClearBtn" class="clear-btn" hidden>Clear</button>
+</div>
+<p id="searchResultCount" class="search-result-count" hidden></p>
+
+<div id="pastWhispersList"></div>
+            </div>
+        </div>
+    </section>
+    <!-- Upcoming Events & Ministry Calendar Section -->
+    <section id="events" class="section events">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Ministry Calendar</span>
+            <h2>Events &amp; Sacred Convocations</h2>
+            <p class="section-subtitle">Seasons of prayer, conferences and revival gatherings in 2027.</p>
+        </div>
+        <div class="event-banner">
+            <div class="event-info">
+                <span class="badge" id="nextBadge">Next event</span>
+                <h3 id="nextTitle"></h3>
+                <p id="nextText"></p>
+            </div>
+            <div class="countdown-box" id="nextCountdown">
+                <div class="time-unit"><span id="cdDays">00</span><small>Days</small></div>
+                <div class="time-unit"><span id="cdHours">00</span><small>Hours</small></div>
+                <div class="time-unit"><span id="cdMins">00</span><small>Mins</small></div>
+                <div class="time-unit"><span id="cdSecs">00</span><small>Secs</small></div>
+            </div>
+        </div>
+        <div class="events-grid" id="eventsGrid"></div>
+    </div>
+</section>
+
+<!-- Directors & Ministry Directorates Section -->
+    <section id="leadership" class="section leadership bg-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Governance &amp; Stewardship</span>
+            <h2>Ministry Leadership</h2>
+            <p class="section-subtitle">Servant-leaders entrusted with stewarding Servants of God Arena with excellence and spiritual discernment.</p>
+        </div>
+        <div class="directors-grid">
+            <div class="director-card director-card--oversight">
+                <div class="director-card-top"><span class="director-badge">General Oversight</span></div>
+                <div class="director-avatars">
+                    <img src="images/alfred-wabuko.jpg" alt="Bro Alfred Wabuko" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/nicholas-kipkosgei.jpg" alt="Bro Nicholas Kipkosgei" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Bro Alfred Wabuko &amp; Bro Nicholas Kipkosgei</h3>
+                <p class="director-role">Spiritual Covering &amp; Overall Ministry Direction</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Prayer Department</span></div>
+                <div class="director-avatars">
+                    <img src="images/kelvin-alwanga.jpg" alt="Mr. Kelvin Alwang’a" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/amaris-promise.jpg" alt="Sister Promise" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Mr. Kelvin Alwang’a &amp; Sister Promise</h3>
+                <p class="director-role">Prayer Altars, Watchmen &amp; Spiritual Warfare</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Word Docket</span></div>
+                <div class="director-avatars">
+                    <img src="images/ruth-seth.jpg" alt="Min Ruth Seth" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/alfred-wabuko.jpg" alt="Min Alfred Wabuko" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Min Ruth Seth &amp; Min Alfred Wabuko</h3>
+                <p class="director-role">Biblical Teaching, Doctrine &amp; Spiritual Growth</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Sounds Docket</span></div>
+                <div class="director-avatars">
+                    <img src="images/alvine-otsieno.jpg" alt="Mr. Alvine Otsieno" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/valentine-kidula.jpg" alt="Min Valentine Kidula" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Mr. Alvine Otsieno &amp; Min Valentine Kidula</h3>
+                <p class="director-role">Praise, Worship &amp; Sanctuary Sound Atmosphere</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Hospitality</span></div>
+                <div class="director-avatars">
+                    <img src="images/nicholas-kipkosgei.jpg" alt="Min Nicholas Kipkosgei" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Min Nicholas Kipkosgei</h3>
+                <p class="director-role">Guest Reception, Welfare &amp; Fellowship Care</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Missions &amp; Evangelism</span></div>
+                <div class="director-avatars">
+                    <img src="images/stephen-wasilwa.jpg" alt="Pst Stephen Wasilwa" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                    <img src="images/seth-omusila.jpg" alt="Seth Omusila" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Pst Stephen Wasilwa &amp; Seth Omusila</h3>
+                <p class="director-role">Soul Winning, Outreach &amp; Kingdom Expansion</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">IT &amp; Finance</span></div>
+                <div class="director-avatars">
+                    <img src="images/paul-omusila.jpg" alt="Min Paul Omusila" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Min Paul Omusila</h3>
+                <p class="director-role">Digital Systems, Media &amp; Financial Stewardship</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">Diaspora Affairs</span></div>
+                <div class="director-avatars">
+                    <img src="images/duan-kelly.jpg" alt="Min Duan Kelly" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Min Duan Kelly</h3>
+                <p class="director-role">Global Brethren Connection &amp; Diaspora Coordination</p>
+            </div>
+            <div class="director-card">
+                <div class="director-card-top"><span class="director-badge">SoG Uganda</span></div>
+                <div class="director-avatars">
+                    <img src="images/brian-apunyu.jpg" alt="Min Brian Apunyu" class="director-avatar" width="62" height="62" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <h3 class="director-names">Min Brian Apunyu</h3>
+                <p class="director-role">Leading the Servants of God Arena family in Uganda</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Servants of God Arena</h3>
+                <p>Raising a pure breed</p>
+            </div>
+            <div>
+                <h4>Location & Contact</h4>
+                <p>SOG Arena Whatsapp Platform</p>
+                <p>Phone: <a href="tel:+254706993321">+254 706 993 321</a></p>
+                <p>Email: <a href="mailto:servantsofgodarena1@gmail.com">servantsofgodarena1@gmail.com</a></p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Weekly Activities</a></li>
+                    <li><a href="#sacred-whispers">Sacred Whispers</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#leadership">Directors</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Servants of God Arena. All Rights Reserved.</p>
+        </div>
+    </footer>
+<!-- Floating Popping WhatsApp Group Button -->
+    <a href="https://chat.whatsapp.com/HBt7SgOvi40AdDq1IhIwec"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Join Servants of God Arena WhatsApp Group">
+        <span class="whatsapp-tooltip">Join Our WhatsApp Group</span>
+        <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+            <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.09 28.8l6.564-1.722a12.74 12.74 0 0 0 6.35 1.722h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.432h-.005a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-3.896 1.022 1.04-3.798-.252-.402a10.6 10.6 0 0 1-1.626-5.642c0-5.864 4.772-10.636 10.64-10.636 2.84 0 5.51 1.108 7.518 3.118a10.566 10.566 0 0 1 3.114 7.522c0 5.866-4.774 10.628-10.634 10.628zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.108-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.292.32-1.118 1.094-1.118 2.666 0 1.574 1.146 3.094 1.306 3.308.16.212 2.254 3.442 5.462 4.826.764.33 1.358.526 1.822.674.766.244 1.464.21 2.014.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+        </svg>
+    </a>
+    <!-- Link to your JavaScript file -->
+    <script src="whispers.js"></script>
+    <script src="script.js"></script>
+    <script src="reading.js"></script>
+    <script src="events.js"></script>
+    <script src="polish.js"></script>
+<!-- Libraries for Image & PDF Export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body>
+</html>
